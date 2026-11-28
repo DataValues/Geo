@@ -18,20 +18,20 @@ use ValueParsers\ValueParser;
  */
 abstract class LatLongParserBase implements ValueParser {
 
-	public const FORMAT_NAME = 'geo-coordinate';
+	public const string FORMAT_NAME = 'geo-coordinate';
 
 	/**
 	 * The symbols representing the different directions for usage in directional notation.
 	 */
-	public const OPT_NORTH_SYMBOL = 'north';
-	public const OPT_EAST_SYMBOL = 'east';
-	public const OPT_SOUTH_SYMBOL = 'south';
-	public const OPT_WEST_SYMBOL = 'west';
+	public const string OPT_NORTH_SYMBOL = 'north';
+	public const string OPT_EAST_SYMBOL = 'east';
+	public const string OPT_SOUTH_SYMBOL = 'south';
+	public const string OPT_WEST_SYMBOL = 'west';
 
 	/**
 	 * The symbol to use as a separator between latitude and longitude.
 	 */
-	public const OPT_SEPARATOR_SYMBOL = 'separator';
+	public const string OPT_SEPARATOR_SYMBOL = 'separator';
 
 	private ParserOptions $options;
 

@@ -35,64 +35,64 @@ class LatLongFormatter implements ValueFormatter {
 	/**
 	 * Output formats for use with the self::OPT_FORMAT option.
 	 */
-	public const TYPE_FLOAT = 'float';
-	public const TYPE_DMS = 'dms';
-	public const TYPE_DM = 'dm';
-	public const TYPE_DD = 'dd';
+	public const string TYPE_FLOAT = 'float';
+	public const string TYPE_DMS = 'dms';
+	public const string TYPE_DM = 'dm';
+	public const string TYPE_DD = 'dd';
 
 	/**
 	 * The symbols representing the different directions for usage in directional notation.
 	 * @since 0.1
 	 */
-	public const OPT_NORTH_SYMBOL = 'north';
-	public const OPT_EAST_SYMBOL = 'east';
-	public const OPT_SOUTH_SYMBOL = 'south';
-	public const OPT_WEST_SYMBOL = 'west';
+	public const string OPT_NORTH_SYMBOL = 'north';
+	public const string OPT_EAST_SYMBOL = 'east';
+	public const string OPT_SOUTH_SYMBOL = 'south';
+	public const string OPT_WEST_SYMBOL = 'west';
 
 	/**
 	 * The symbols representing degrees, minutes and seconds.
 	 * @since 0.1
 	 */
-	public const OPT_DEGREE_SYMBOL = 'degree';
-	public const OPT_MINUTE_SYMBOL = 'minute';
-	public const OPT_SECOND_SYMBOL = 'second';
+	public const string OPT_DEGREE_SYMBOL = 'degree';
+	public const string OPT_MINUTE_SYMBOL = 'minute';
+	public const string OPT_SECOND_SYMBOL = 'second';
 
 	/**
 	 * Flags for use with the self::OPT_SPACING_LEVEL option.
 	 */
-	public const OPT_SPACE_LATLONG = 'latlong';
-	public const OPT_SPACE_DIRECTION = 'direction';
-	public const OPT_SPACE_COORDPARTS = 'coordparts';
+	public const string OPT_SPACE_LATLONG = 'latlong';
+	public const string OPT_SPACE_DIRECTION = 'direction';
+	public const string OPT_SPACE_COORDPARTS = 'coordparts';
 
 	/**
 	 * Option specifying the output format (also referred to as output type). Must be one of the
 	 * self::TYPE_… constants.
 	 */
-	public const OPT_FORMAT = 'geoformat';
+	public const string OPT_FORMAT = 'geoformat';
 
 	/**
 	 * Boolean option specifying if negative coordinates should have minus signs, e.g. "-1°, -2°"
 	 * (false) or cardinal directions, e.g. "1° S, 2° W" (true). Default is false.
 	 */
-	public const OPT_DIRECTIONAL = 'directional';
+	public const string OPT_DIRECTIONAL = 'directional';
 
 	/**
 	 * Option for the separator character between latitude and longitude. Defaults to a comma.
 	 */
-	public const OPT_SEPARATOR_SYMBOL = 'separator';
+	public const string OPT_SEPARATOR_SYMBOL = 'separator';
 
 	/**
 	 * Option specifying the amount and position of space characters in the output. Must be an array
 	 * containing zero or more of the self::OPT_SPACE_… flags.
 	 */
-	public const OPT_SPACING_LEVEL = 'spacing';
+	public const string OPT_SPACING_LEVEL = 'spacing';
 
 	/**
 	 * Option specifying the precision in fractional degrees. Must be a number or numeric string.
 	 */
-	public const OPT_PRECISION = 'precision';
+	public const string OPT_PRECISION = 'precision';
 
-	private const DEFAULT_PRECISION = 1 / 3600;
+	private const float DEFAULT_PRECISION = 1 / 3600;
 
 	private FormatterOptions $options;
 

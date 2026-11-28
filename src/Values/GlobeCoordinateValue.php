@@ -31,7 +31,7 @@ class GlobeCoordinateValue implements DataValue {
 	/**
 	 * Wikidata concept URI for the Earth. Used as default value when no other globe was specified.
 	 */
-	public const GLOBE_EARTH = 'http://www.wikidata.org/entity/Q2';
+	public const string GLOBE_EARTH = 'http://www.wikidata.org/entity/Q2';
 
 	/**
 	 * @param LatLongValue $latLong

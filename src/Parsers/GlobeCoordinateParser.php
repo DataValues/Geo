@@ -27,13 +27,13 @@ use ValueParsers\ValueParser;
  */
 class GlobeCoordinateParser implements ValueParser {
 
-	public const FORMAT_NAME = 'globe-coordinate';
+	public const string FORMAT_NAME = 'globe-coordinate';
 
 	/**
 	 * Option specifying the globe. Should be a string containing a Wikidata concept URI.
 	 * Defaults to Earth.
 	 */
-	public const OPT_GLOBE = 'globe';
+	public const string OPT_GLOBE = 'globe';
 
 	private ParserOptions $options;
 	private ?LatLongPrecisionParser $latLongPrecisionParser = null;

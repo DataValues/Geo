@@ -16,7 +16,7 @@ use ValueParsers\ParseException;
  */
 class FloatCoordinateParser extends LatLongParserBase {
 
-	public const FORMAT_NAME = 'float-coordinate';
+	public const string FORMAT_NAME = 'float-coordinate';
 
 	/**
 	 * @see LatLongParserBase::getParsedCoordinate
