@@ -37,30 +37,30 @@ use ValueParsers\ValueParser;
  */
 class LatLongParser implements ValueParser {
 
-	public const TYPE_FLOAT = 'float';
-	public const TYPE_DMS = 'dms';
-	public const TYPE_DM = 'dm';
-	public const TYPE_DD = 'dd';
+	public const string TYPE_FLOAT = 'float';
+	public const string TYPE_DMS = 'dms';
+	public const string TYPE_DM = 'dm';
+	public const string TYPE_DD = 'dd';
 
 	/**
 	 * The symbols representing the different directions for usage in directional notation.
 	 */
-	public const OPT_NORTH_SYMBOL = 'north';
-	public const OPT_EAST_SYMBOL = 'east';
-	public const OPT_SOUTH_SYMBOL = 'south';
-	public const OPT_WEST_SYMBOL = 'west';
+	public const string OPT_NORTH_SYMBOL = 'north';
+	public const string OPT_EAST_SYMBOL = 'east';
+	public const string OPT_SOUTH_SYMBOL = 'south';
+	public const string OPT_WEST_SYMBOL = 'west';
 
 	/**
 	 * The symbols representing degrees, minutes and seconds.
 	 */
-	public const OPT_DEGREE_SYMBOL = 'degree';
-	public const OPT_MINUTE_SYMBOL = 'minute';
-	public const OPT_SECOND_SYMBOL = 'second';
+	public const string OPT_DEGREE_SYMBOL = 'degree';
+	public const string OPT_MINUTE_SYMBOL = 'minute';
+	public const string OPT_SECOND_SYMBOL = 'second';
 
 	/**
 	 * The symbol to use as a separator between latitude and longitude.
 	 */
-	public const OPT_SEPARATOR_SYMBOL = 'separator';
+	public const string OPT_SEPARATOR_SYMBOL = 'separator';
 
 	private ParserOptions $options;
 

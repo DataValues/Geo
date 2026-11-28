@@ -19,13 +19,13 @@ use ValueParsers\ParserOptions;
  */
 class DmCoordinateParser extends DdCoordinateParser {
 
-	public const FORMAT_NAME = 'dm-coordinate';
+	public const string FORMAT_NAME = 'dm-coordinate';
 
 	/**
 	 * The symbols representing minutes.
 	 * @since 0.1
 	 */
-	public const OPT_MINUTE_SYMBOL = 'minute';
+	public const string OPT_MINUTE_SYMBOL = 'minute';
 
 	/**
 	 * @param ParserOptions|null $options

@@ -24,7 +24,7 @@ class DdCoordinateParser extends LatLongParserBase {
 	 * The symbol representing degrees.
 	 * @since 0.1
 	 */
-	public const OPT_DEGREE_SYMBOL = 'degree';
+	public const string OPT_DEGREE_SYMBOL = 'degree';
 
 	/**
 	 * Delimiters used to split a coordinate string when unable to split by using the separator.
